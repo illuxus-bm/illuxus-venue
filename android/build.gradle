@@ -1,8 +1,15 @@
 // Top-level build file where you can add configuration options common to all sub-projects/modules.
 
+// Every Android library (AGP, AndroidX, Kotlin, ...) is vendored in
+// android/vendor/maven so builds don't depend on Google Maven / Maven Central.
+// It is searched first; the remote repositories remain only as a fallback for
+// upgrades (re-vendor afterwards: see docs/VENDORED_DEPENDENCIES.md).
+def vendorMaven = new File(rootDir, "vendor/maven")
+
 buildscript {
-    
+    def vendorRepo = new File(rootDir, "vendor/maven")
     repositories {
+        maven { url = vendorRepo.toURI() }
         google()
         mavenCentral()
     }
@@ -18,7 +25,15 @@ buildscript {
 apply from: "variables.gradle"
 
 allprojects {
+    // Also applies to the Capacitor modules in node_modules, which declare
+    // their own google()/mavenCentral(): the vendored repo comes first.
+    buildscript {
+        repositories {
+            maven { url = vendorMaven.toURI() }
+        }
+    }
     repositories {
+        maven { url = vendorMaven.toURI() }
         google()
         mavenCentral()
     }
