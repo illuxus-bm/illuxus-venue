@@ -104,3 +104,9 @@ app/src/main/res/xml/config.xml
 keystore.properties
 *.jks
 *.keystore
+
+# Vendored dependencies (android/vendor): keep every file. Maven paths such as
+# com/android/tools/build/ and *.aar libraries must not match the rules above.
+!/vendor/**
+# ...except the Gradle zip that scripts/vendor-android.mjs assembles from parts.
+/vendor/gradle/*.zip
