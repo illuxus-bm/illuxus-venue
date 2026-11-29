@@ -32,7 +32,10 @@ jobs:
         with:
           node-version: ${{ env.NODE_VERSION }}
           cache: npm
-      - run: npm ci
+      - name: Install from vendored packages (no registry)
+        run: node scripts/vendor-npm.mjs --install
+      - name: Every dependency is vendored (npm, Prisma engines, iOS, Android)
+        run: npm run deps:check
       - run: npm run lint
       - run: npm run typecheck
       - run: npm test
@@ -94,7 +97,8 @@ jobs:
         with:
           node-version: ${{ env.NODE_VERSION }}
           cache: npm
-      - run: npm ci
+      - name: Install from vendored packages (no registry)
+        run: node scripts/vendor-npm.mjs --install
       - name: Migrations match the Prisma schema (no drift)
         if: matrix.flavor == 'aws'
         run: |
@@ -137,17 +141,17 @@ jobs:
         with:
           distribution: temurin
           java-version: "21"
-          cache: gradle
       - uses: android-actions/setup-android@v3
         with:
           # The action's default list includes the removed "tools" package,
           # which makes current sdkmanager (cmdline-tools 16+) fail.
           packages: "platform-tools platforms;android-36"
-      - run: npm ci
+      - name: Install from vendored packages (no registry)
+        run: node scripts/vendor-npm.mjs --install
       - run: npm run cap:sync
       - name: Build debug APK and run Android lint
         working-directory: android
-        run: ./gradlew --no-daemon assembleDebug lintDebug
+        run: ./gradlew --offline --no-daemon assembleDebug lintDebug
       - uses: actions/upload-artifact@v5
         with:
           name: android-debug-apk
@@ -183,7 +187,6 @@ jobs:
         with:
           distribution: temurin
           java-version: "21"
-          cache: gradle
       - uses: android-actions/setup-android@v3
         with:
           # The action's default list includes the removed "tools" package,
@@ -191,10 +194,11 @@ jobs:
           packages: "platform-tools platforms;android-36"
       - name: Restore upload keystore
         run: echo "${{ secrets.ANDROID_KEYSTORE_BASE64 }}" | base64 -d > "$ANDROID_KEYSTORE_PATH"
-      - run: npm ci
+      - name: Install from vendored packages (no registry)
+        run: node scripts/vendor-npm.mjs --install
       - run: npm run cap:sync
       - working-directory: android
-        run: ./gradlew --no-daemon bundleRelease
+        run: ./gradlew --offline --no-daemon bundleRelease
       - uses: actions/upload-artifact@v5
         with:
           name: android-release-aab
@@ -215,7 +219,8 @@ jobs:
         with:
           node-version: ${{ env.NODE_VERSION }}
           cache: npm
-      - run: npm ci
+      - name: Install from vendored packages (no registry)
+        run: node scripts/vendor-npm.mjs --install
       - run: npm run cap:sync
       - name: Build for iOS Simulator (unsigned)
         run: |

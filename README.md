@@ -18,7 +18,7 @@ and iOS apps** (Capacitor), all from the same codebase.
 ## Getting started
 
 ```sh
-npm ci                      # also generates the Prisma client
+npm run deps:install        # installs ONLY from vendored copies in the repo (see below)
 cp .env.example .env        # web app settings (VITE_*)
 # API settings: see server/.env.example (same .env file works for both)
 npm run api:dev             # API on http://localhost:8787
@@ -29,10 +29,20 @@ Or run Postgres + S3 (MinIO) + the API in containers: `docker compose up --build
 
 Requires Node 22+. See `.env.example` for every variable.
 
+## Vendored dependencies
+
+Every library (npm packages, Prisma's native engine, fonts, Capacitor's iOS
+frameworks, Android/Gradle libraries and Gradle itself) is stored in the
+repository, so the project builds even if a package is removed upstream or
+the build machine is offline. See
+[docs/VENDORED_DEPENDENCIES.md](docs/VENDORED_DEPENDENCIES.md); after
+changing dependencies run `npm run deps:vendor`.
+
 ## Scripts
 
 | Script | What it does |
 | --- | --- |
+| `npm run deps:install` / `deps:vendor` / `deps:check` | Offline install from `vendor/` / re-vendor after dependency changes / verify (CI) |
 | `npm run dev` | Vite dev server on :8081 (proxies `/api` → :8787) |
 | `npm run api:dev` / `api:build` / `api:start` | API server (watch / compile / run compiled) |
 | `npm run test:api` | API integration tests on Postgres (`TEST_PG_URL`, `TEST_DB_FLAVOR=aws\|supabase`) |
