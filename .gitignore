@@ -44,3 +44,8 @@ coverage
 # Prisma client (generated on install) and API build output
 server/src/generated
 server/dist
+
+# Assembled from android/vendor/gradle/*.part-* by scripts/vendor-android.mjs
+android/vendor/gradle/*.zip
+# Local npm cache seeded from vendor/npm by scripts/vendor-npm.mjs --install
+.npm-vendor-cache

@@ -1,0 +1,7 @@
+# Vendored third-party artifacts: store as binary, never diff or merge.
+vendor/npm/*.tgz binary
+vendor/prisma-engines/** binary
+android/vendor/maven/**/*.jar binary
+android/vendor/maven/**/*.aar binary
+android/vendor/gradle/*.part-* binary
+ios/vendor/capacitor-swift-pm/*.xcframework/** binary

@@ -7,7 +7,12 @@ FROM node:22-alpine AS build
 WORKDIR /app
 COPY package.json package-lock.json prisma.config.ts ./
 COPY server/prisma ./server/prisma
-RUN npm ci --no-audit --no-fund
+# Install only from vendored packages + Prisma engines: no registry or
+# binaries.prisma.sh needed (the build works with networking disabled).
+COPY scripts/vendor-npm.mjs scripts/vendor-prisma.mjs ./scripts/
+COPY vendor/npm ./vendor/npm
+COPY vendor/prisma-engines ./vendor/prisma-engines
+RUN node scripts/vendor-npm.mjs --install && rm -rf .npm-vendor-cache
 COPY server ./server
 RUN npm run api:build && npm prune --omit=dev --no-audit --no-fund
 

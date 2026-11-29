@@ -65,18 +65,6 @@ export default defineConfig(({ mode }) => {
           clientsClaim: true,
           skipWaiting: true,
           maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
-          runtimeCaching: [
-            {
-              urlPattern: ({ url }) =>
-                url.origin === "https://fonts.googleapis.com" ||
-                url.origin === "https://fonts.gstatic.com",
-              handler: "StaleWhileRevalidate",
-              options: {
-                cacheName: "google-fonts",
-                expiration: { maxEntries: 20, maxAgeSeconds: 60 * 60 * 24 * 365 },
-              },
-            },
-          ],
         },
       }),
     ],
