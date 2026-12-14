@@ -6,15 +6,20 @@
 ## 0. Blocker: fix today
 GoDaddy reports that **eliteforums.co.in will not resolve until the .IN registry contact verification is done** (email of 10 Dec). Every sponsor link points there. Log in to GoDaddy, open Domain Portfolio, click "Pending Verification" and verify the phone number and email. It takes about 5 minutes. After that, check that https://innovahack.eliteforums.co.in/ and /partners load.
 
-## 1. Offers by sponsor type (proposed prices: confirm before quoting)
-| Package | For | What they get | Suggested ask |
+## 1. Official sponsorship tiers (from the Chapter 2 brochure, approved by Harsh)
+Brochure: `InnovaHack_Chapter2_Sponsorship_Brochure.pdf`, attached on deck requests, interested replies and follow-up 2.
+
+| Tier | Price | Benefits (brochure) | Best pitched to |
 |---|---|---|---|
-| **FinTech Track Partner** (1 slot, exclusive per category) | Co-op / small finance / payments banks | Their own branded FinTech problem statement; judging seat; on-site account-opening desk for winners (about 50 winning-team members, voluntary and subject to KYC); first right to interview finalists; logo on all creatives and certificates; 5-minute stage slot | ₹1–1.5 L |
-| **Banking Associate** | Smaller co-op banks | Logo, stall or desk, opt-in account onboarding, hiring access | ₹40–60 K |
-| **AI Domain Partner** | AI/API companies (international and Indian) | Branded AI problem statement, workshop for both cohorts, "Best use of X" prize, adoption report | USD 1–3 K cash, or credits plus a prize |
-| **Education Partner** | Study-abroad, education-loan and edtech companies | Workshop slot, counselling desk, consent-based opt-in lead form (DPDP-compliant), logo, mailer to registrants | ₹50–75 K |
-| **Hiring Partner** | Any employer | Résumé book of opted-in participants, interview day with finalists | ₹30–50 K |
-| **In-kind** | Anyone | Credits, swag, prizes, venue or food | Counts toward partner listing |
+| **Bronze Partner** | INR 30,000 | Website logo, digital acknowledgement, stage recognition, 2 invitations | Small co-op banks, incubators, small edtechs |
+| **Silver Partner** | INR 50,000 | Bronze benefits + promotional logo placement, dedicated social-media post, 3 invitations | Co-op banks, study-abroad firms, education-loan firms |
+| **Gold Partner** | INR 75,000 | Silver benefits + prominent branding, product/service showcase, mentorship opportunity, 4 invitations | Universities, edtechs, AI tools |
+| **Powered By** (strategic) | INR 1,25,000 | Premium branding, official domain partnership (AI or Startup Track), co-created challenge, expert workshop/mentorship, 6 invitations | FinTech Track bank (own problem statement + ~50 winner accounts, KYC), AI Domain Partner |
+| **Title Partner** (strategic) | INR 2,50,000 | Top-level branding, title association, possible category exclusivity, opening/closing speech, branded challenge, dedicated promotion, 8 invitations | Larger SFB or payments bank, big AI company |
+| **In-kind / custom** | Valued separately | Credits, APIs, licences, devices, prizes, merch, meals, venue or media; valuation agreed in writing | AI and dev-tool companies (credits + prize) |
+
+Activation types (brochure): Challenge, Technology, Knowledge (mentor or judge), Experience (booth, workshop, swag) and Hiring/Talent (opt-in only).
+Bank-specific add-ons on top of a tier: FinTech problem statement, about 50 winning-team members opening accounts (voluntary, KYC), and hiring access.
 
 Rules: no lead data is shared without the participant's explicit opt-in (DPDP Act 2023). Account opening is always voluntary.
 
