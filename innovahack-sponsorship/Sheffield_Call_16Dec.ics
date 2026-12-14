@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Elite Forums//InnovaHack//EN
+METHOD:REQUEST
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:innovahack-sheffield-20261216@eliteforums
+DTSTAMP:20261214T100000Z
+DTSTART:20261216T060000Z
+DTEND:20261216T063000Z
+SUMMARY:InnovaHack Chapter 2 x University of Sheffield – Education Partner call
+DESCRIPTION:Call between Harsh Tambade (Elite Forums) and Shweta Dua (Country Manager – India\, University of Sheffield) to discuss the Sheffield Education Partner opportunity at InnovaHack Chapter 2. Event: https://innovahack.eliteforums.co.in/ . Shweta's number: 9289066733.
+ORGANIZER;CN=Harsh Tambade:mailto:eliteforumsindia@gmail.com
+ATTENDEE;CN=Shweta Dua;ROLE=REQ-PARTICIPANT;PARTSTAT=NEEDS-ACTION;RSVP=TRUE:mailto:s.dua@sheffield.ac.uk
+ATTENDEE;CN=Harsh Tambade;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED:mailto:eliteforumsindia@gmail.com
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Sheffield call in 30 minutes
+END:VALARM
+END:VEVENT
+END:VCALENDAR
