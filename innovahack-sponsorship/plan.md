@@ -7,7 +7,7 @@
 GoDaddy reports that **eliteforums.co.in will not resolve until the .IN registry contact verification is done** (email of 10 Dec). Every sponsor link points there. Log in to GoDaddy, open Domain Portfolio, click "Pending Verification" and verify the phone number and email. It takes about 5 minutes. After that, check that https://innovahack.eliteforums.co.in/ and /partners load.
 
 ## 1. Official sponsorship tiers (from the Chapter 2 brochure, approved by Harsh)
-Brochure: `InnovaHack_Chapter2_Sponsorship_Brochure.pdf`, attached on deck requests, interested replies and follow-up 2.
+Brochure: `InnovaHack_Chapter2_Brochure_compressed.pdf` (0.9 MB; the 7.2 MB original is too large for the Gmail connector), attached on deck requests, interested replies and follow-up 2.
 
 | Tier | Price | Benefits (brochure) | Best pitched to |
 |---|---|---|---|
